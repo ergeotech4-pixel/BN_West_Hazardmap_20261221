@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Hazard map_West pit</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      margin: 0;
+      display: flex;
+      justify-content: center;
+    }
+    .container { 
+      position: relative; 
+      display: inline-block; 
+    }
+    .hotspot {
+      position: absolute;
+      width: 60px; height: 20px;
+      background: transparent;
+      cursor: pointer;  
+    }
+    .popup {
+      position: absolute;
+      background: #fff;
+      border: 3px solid red;     /* Улаан хүрээ */
+      padding: 10px;
+      width: 1500px;       
+      box-shadow: 2px 2px 5px #aaa;
+      z-index: 10;
+      opacity: 0;                
+      pointer-events: none;      
+      transform: translateY(30px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+    .popup.show {
+      opacity: 1;
+      pointer-events: auto;      
+      transform: translateY(0); 
+    }
+    .popup h3 {
+      font-size: 20px;           
+      background: orange;        
+      padding: 5px;
+      margin: -10px -10px 10px -10px; 
+      color: #000;
+    }
+    .popup img { width: 100%; margin-top: 5px; }
+    .close {
+      color: black;
+      cursor: pointer;
+      float: right;
+      font-size: 48px;           
+      font-weight: bold;
+    }
+    .eng {
+      color: blue;
+      font-style: italic;
+      display: block;
+      margin-top: 8px;
+    }
+  </style>
+  <script>
+    function openPopup(id) {
+      document.getElementById(id).classList.add('show');
+    }
+    function closePopup(id) {
+      document.getElementById(id).classList.remove('show');
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <!-- Суурь зураг -->
+    <img src="PLAN.JPG" width="1500">
+
+    <!-- GT Hazard-8 -->
+    <div class="hotspot" style="left:210.09px; top:150.67px;" onclick="openPopup('GT Hazard-8')"></div>
+    <div id="GT Hazard-8" class="popup" style="left:0; top:40px;">
+      <span class="close" onclick="closePopup('GT Hazard-8')">[x]</span>
+      <h3>GT Hazard-8</h3>
+      <p> 
+        Үерийн ус урсаж хаягдлын овоолго доогуур шургаснаар урд ирмэг дагуу давхар цууралт үүссэн. Тус цууралт нь 1610м түвшинд 750м орчим урттай. Ирмэгээс 1-2м зайд хамгаалалтын хөмсөг тавьж тээвэрлэлтийн замаас тусгаарласан. Шинээр ирмэг дагуу хагарал, цууралт үүсэх, гулсалт нуралт ажиглагдах буюу тогтворгүй нөхцөл байдал үүсэх тохиолдолд геотехникийн инженерт нэн даруй мэдэгдэж, нөхцөл байдлыг шалгуулж, яаралтай арга хэмжээг авах шаардлагатай.
+      </p>
+      <img src="GT Hazard-8.jpg" alt="GT Hazard-8 зураг">
+    </div>
+
+   <!-- GT Hazard-1 -->
+    <div class="hotspot" style="left:1060.6px; top:315.5px;" onclick="openPopup('GT Hazard-1')"></div>
+    <div id="GT Hazard-1" class="popup" style="left:0; top:40px;">
+      <span class="close" onclick="closePopup('GT Hazard-1')">[x]</span>
+      <h3>GT Hazard-1</h3>
+      <p>
+        Стрип 2-3 уурхайн урд өндөр хананы ирмэг дагуу өгөршсөн хөрс, чулуулгаас бүрдэх зөөлөн материалтай хэсэгт гадаргуугийн хэд хэдэн цууралт үүссэн. Тухайн талбайн нөхцөл байдалд тогтмол хяналт мониторинг хийж байна. Эрсдэлийн үнэлгээний дагуу тухайн аюултай бүсэд олборлолтын ажил явагдаж байгаа бөгөөд тус эрсдэлтэй бүсийн нийт талбайн ойролцоогоор 65%-ийг олборлоод байна. Олборлолтын явцад шинээр хагарал, цууралт үүсээгүй бөгөөд гулсалт, нуралтын шинж тэмдэг ажиглагдаагүй байна
+      </p>
+      <img src="GT Hazard-1.jpg" alt="GT Hazard-1 зураг">
+    </div>
+
+    <!-- GT Hazard-2 -->
+    <div class="hotspot" style="left:1070px; top:218.03px;" onclick="openPopup('GT Hazard-2')"></div>
+    <div id="GT Hazard-2" class="popup" style="left:0; top:40px;">
+      <span class="close" onclick="closePopup('GT Hazard-2')">[x]</span>
+      <h3>GT Hazard-2</h3>
+      <p>
+      Өгөршсөн хөрс, чулуулгаас бүрдэх зөөлөн материалтай хэсгийн ирмэг дагуу дугуй хэлбэрийн цууралтууд үүссэн. Ирмэг дагуу шинээр хагарал, цууралт үүсэх, гулсалт, нуралт зэрэг тогтворгүй нөхцөл байдал үүсэх тохиолдолд геотехникийн инженерт нэн даруй мэдэгдэж, нөхцөл байдлыг шалгуулж, яаралтай арга хэмжээг авах шаардлагатай.
+      </p>
+      <img src="GT Hazard-2.jpg" alt="GT Hazard-2 зураг">
+    </div>
+
+    <!-- GT Hazard-3 -->
+    <div class="hotspot" style="left:935.77px; top:70.06px;" onclick="openPopup('GT Hazard-3')"></div>
+    <div id="GT Hazard-3" class="popup" style="left:0; top:40px;">
+      <span class="close" onclick="closePopup('GT Hazard-3')">[x]</span>
+      <h3>GT Hazard-3</h3>
+      <p>
+         Өгөршсөн хөрс чулуулагтай зөөлөн материал дээр ирмэг дагуу дугуй хэлбэрийн цууралтууд үүссэн. Шинээр ирмэг дагуу хагарал, цууралт үүсэх, гулсалт нуралт ажиглагдах буюу тогтворгүй нөхцөл байдал үүсэх тохиолдолд геотехникийн инженерт яаралтай мэдэгдэж шалгуулах шаардлагатай.      </p>
+      <img src="GT Hazard-3.jpg" alt="GT Hazard-3 зураг">
+    </div>
+
+        <!-- GT Hazard-11 -->
+    <div class="hotspot" style="left:180.27px; top:700.04px;" onclick="openPopup('GT Hazard-11')"></div>
+    <div id="GT Hazard-11" class="popup" style="left:0; top:40px;">
+      <span class="close" onclick="closePopup('GT Hazard-11')">[x]</span>
+      <h3>GT Hazard-11</h3>
+      <p>
+        Баруун уурхайн налуу зам 4-н хойд хананы 1500-н түвшингийн 10м доголын ирмэг дагуу V500 нүүрсний давхраас дээр давхар цууралтууд үүссэн. Эрсдэл бүхий талбайн үзлэгийг "TARP"-ын дагуу тогтмол хийх, тухайн эрсдэлтэй бүсэд ойр ажиллах тохиолдолд JHA болон Эрсдэлийн үнэлгээ хийж ажиллах. Шинээр ирмэг дагуу хагарал, цууралт үүсэх, гулсалт нуралт ажиглагдах буюу тогтворгүй нөхцөл байдал үүсэх тохиолдолд геотехникийн инженерт нэн даруй мэдэгдэж, нөхцөл байдлыг шалгуулж, яаралтай арга хэмжээг авах шаардлагатай.
+      </p>
+      <img src="GT Hazard-11.jpg" alt="GT Hazard-11 зураг">
+    </div>
+       <!-- GT Hazard-12 -->
+    <div class="hotspot" style="left:945.27px; top:568.04px;" onclick="openPopup('GT Hazard-12')"></div>
+    <div id="GT Hazard-12" class="popup" style="left:0; top:40px;">
+      <span class="close" onclick="closePopup('GT Hazard-12')">[x]</span>
+      <h3>GT Hazard-12</h3>
+      <p>
+        Барууннаран баруун уурхайн урд ахилтын бүсэд RL-1550 түвшний доголын ирмэгээс 9 м зайд ойролцоогоор 50 м урттай, мөн RL-1560 түвшний доголын хажуугийн нүүр хэсгийг хамарсан 120 м урттай зэрэгцээ хагарал, цууралтууд үүсэж, тухайн хэсэгт 30–40 см-ийн суулт ажиглагдсан. Одоогийн байдлаар хагарал, цууралтын тархалт баруун тийш нэмэгдэх хандлагатай байгаа тул тухайн хажуу налуугийн тогтворжилтын нөхцөл байдалыг хянах зорилгоор экстенсометр багаж байршуулан тогтмол хяналт мониторинг хийж байна. Эрсдэлтэй бүсээс 300м дотогш тэсэлгээний ажил хийхдээ MIC-г 1000кг-д бариулах. Доголын ирмэг дагуу шинээр хагарал, цууралт үүсэх, гулсалт нуралт ажиглагдах буюу тогтворгүй нөхцөл байдал үүсэх тохиолдолд геотехникийн инженерт нэн даруй мэдэгдэж, нөхцөл байдлыг шалгуулж, яаралтай арга хэмжээг авах шаардлагатай.
+      </p>
+      <img src="GT Hazard-12.jpg" alt="GT Hazard-12 зураг">
+    </div>
+       <!-- GT Hazard-13-->
+    <div class="hotspot" style="left:850.27px; top:905px;" onclick="openPopup('GT Hazard-13')"></div>
+    <div id="GT Hazard-13" class="popup" style="left:0; top:40px;">
+      <span class="close" onclick="closePopup('GT Hazard-13')">[x]</span>
+      <h3>GT Hazard-13</h3>
+      <p>
+        Баруун уурхайн урд хаягдлын овоолгийн 1570-н түвшинд борооны улмаас хуучин цууралттай хэсэгт 30-40 см орчим урттай суулт үүссэн. Тухайн эрсдэлтэй бүсэд тэлэлтийн ажил хийх тохиолдолд аюулгүйн зайг авч чөлөөт буулгалт хийх. Буулгалт авсан хэсэгт дозероор түрж дүүргэлт хийж аюулыг арилгасны дараа тэлэлтийн ажлыг эхлүүлнэ.
+
+      </p>
+      <img src="GT Hazard-13.jpg" alt="GT Hazard-13 зураг">
+
+
+  </div>
+</body>
+</html>
